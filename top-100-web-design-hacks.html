@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Top 100 Web Design Hacks for Beginner Web Designers</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f9f9f9; margin: 0; color: #333;}
+    .container { max-width: 900px; margin: 40px auto; background: #fff; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,.06); padding: 30px;}
+    h1 { text-align: center; color: #2476FF; font-size: 2.4em;}
+    ul { list-style: none; padding: 0; }
+    li { margin-bottom: 16px; padding: 14px; border-radius: 6px; background: #FAFAFF; box-shadow: 0 1px 2px rgba(0,0,0,.03);}
+    li span.tip { font-weight: bold; color: #2176FF; }
+    li code { background: #f3f4f8; padding: 2px 5px; border-radius: 3px; font-size: 0.97em; }
+    .highlight { background: #FFEFD6; }
+    @media (max-width: 500px) {
+      .container { padding: 10px; }
+      h1 { font-size: 1.5em;}
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>🎨 Top 100 Web Design Hacks<br><small>For Beginner Web Designers</small></h1>
+  <ul>
+    <li><span class="tip">1. </span> Use <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer&gt;</code> for page structure.</li>
+    <li><span class="tip">2. </span> Always set <code>box-sizing: border-box;</code> in your CSS: <code>* {box-sizing: border-box;}</code></li>
+    <li><span class="tip">3. </span> Use Google Fonts for nice free typography. Example: <code>&lt;link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto"&gt;</code></li>
+    <li><span class="tip">4. </span> Create contrast with background & text color for readability: dark text on light bg or vice versa.</li>
+    <li><span class="tip">5. </span> Use <code>max-width</code> for content containers to prevent lines getting too wide.</li>
+    <li><span class="tip">6. </span> Give buttons ample padding and clear color: <code>&lt;button style="padding:10px 20px;background:#2176FF;color:white;"&gt;Button&lt;/button&gt;</code></li>
+    <li><span class="tip">7. </span> Add hover effects for links: <code>a:hover {text-decoration: underline; color: #2176FF;}</code></li>
+    <li><span class="tip">8. </span> Use SVG icons (free & scalable) from sites like Heroicons or Tabler Icons.</li>
+    <li><span class="tip">9. </span> Make images responsive with <code>img {max-width:100%; height:auto;}</code></li>
+    <li><span class="tip">10. </span> Use semantic elements (<code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;aside&gt;</code>) for better accessibility.</li>
+    <li><span class="tip">11. </span> Define a color palette for your site: use 2-3 main colors and 1 accent.</li>
+    <li><span class="tip">12. </span> Apply shadows for depth: <code>box-shadow: 0 2px 8px rgba(0,0,0,.07);</code></li>
+    <li><span class="tip">13. </span> Use <code>transition</code> for smooth hover/focus/active states: <code>transition: all .2s;</code></li>
+    <li><span class="tip">14. </span> Use <code>rem</code> units for fonts and spacing for scalability.</li>
+    <li><span class="tip">15. </span> Provide enough whitespace between elements for clarity.</li>
+    <li><span class="tip">16. </span> Always add <code>alt</code> text on <code>&lt;img&gt;</code> for accessibility.</li>
+    <li><span class="tip">17. </span> Use CSS Flexbox (<code>display: flex;</code>) for simple layout and alignment.</li>
+    <li><span class="tip">18. </span> Center content easily: <code>display: flex; justify-content:center; align-items:center;</code></li>
+    <li><span class="tip">19. </span> Use <code>:focus</code> for clear input active states for keyboard users.</li>
+    <li><span class="tip">20. </span> <span class="highlight">Test on mobile!</span> Use <code>@media</code> queries for responsive design.</li>
+    <li><span class="tip">21. </span> Use color contrast checker tools (like contrast-ratio.com).</li>
+    <li><span class="tip">22. </span> Group related content using <code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code> in forms.</li>
+    <li><span class="tip">23. </span> Use <code>line-height: 1.5;</code> for better text readability.</li>
+    <li><span class="tip">24. </span> Highlight important info using background color: <code>.highlight</code> class.</li>
+    <li><span class="tip">25. </span> Give links descriptive text, not just "click here".</li>
+    <li><span class="tip">26. </span> Use <code>overflow-wrap: break-word;</code> on text containers to avoid overflow issues.</li>
+    <li><span class="tip">27. </span> Show feedback for actions (e.g., loading spinner or message on form submit).</li>
+    <li><span class="tip">28. </span> Avoid too many fonts; stick to 1-2 typefaces.</li>
+    <li><span class="tip">29. </span> Use lists (<code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>) for grouped items.</li>
+    <li><span class="tip">30. </span> Use breaking lines (<code>&lt;br&gt;</code>) sparingly, prefer margins/padding for spacing.</li>
+    <li><span class="tip">31. </span> Use <code>cursor:pointer;</code> for clickable elements.</li>
+    <li><span class="tip">32. </span> Distinguish primary and secondary buttons with color.</li>
+    <li><span class="tip">33. </span> Round corners for friendly design: <code>border-radius: 8px;</code></li>
+    <li><span class="tip">34. </span> Use placeholders in inputs for quick hints.</li>
+    <li><span class="tip">35. </span> Keep navigation simple and visible at the top.</li>
+    <li><span class="tip">36. </span> Use favicon: <code>&lt;link rel="icon" href="favicon.ico"&gt;</code></li>
+    <li><span class="tip">37. </span> Use overflow auto for scrollable content.</li>
+    <li><span class="tip">38. </span> Add micro-interactions with CSS animations (<code>@keyframes</code>).</li>
+    <li><span class="tip">39. </span> Use <code>position: sticky</code> for headers/sidebar navigation.</li>
+    <li><span class="tip">40. </span> Use <code>min-height: 100vh;</code> for full-height sections.</li>
+    <li><span class="tip">41. </span> Use <code>&lt;label&gt;</code> for all form inputs for better accessibility.</li>
+    <li><span class="tip">42. </span> Hide content visually (but not for screen readers) with a "sr-only" class.</li>
+    <li><span class="tip">43. </span> Use free illustrations from sites like unDraw, Icons8, or OpenDoodles.</li>
+    <li><span class="tip">44. </span> Use <code>gap</code> in flex/grid for simpler spacing.</li>
+    <li><span class="tip">45. </span> Use <code>:root</code> and CSS variables for theme colors: <code>--primary-color: #2476FF;</code></li>
+    <li><span class="tip">46. </span> Make forms keyboard-accessible (tab order).</li>
+    <li><span class="tip">47. </span> Use quality photos (Unsplash, Pexels) for headers/backgrounds.</li>
+    <li><span class="tip">48. </span> Use <code>background: linear-gradient()</code> for colorful backgrounds.</li>
+    <li><span class="tip">49. </span> Validate forms before submitting (HTML5 validation).</li>
+    <li><span class="tip">50. </span> For icons, use <code>&lt;i class="fa fa-icon"&gt;</code> (FontAwesome) or SVG.</li>
+    <li><span class="tip">51. </span> Keep animations short (<1s) for snappy UI.</li>
+    <li><span class="tip">52. </span> Use high-res images for Retina screens (@2x PNGs).</li>
+    <li><span class="tip">53. </span> Use CSS Grid for layout: <code>display: grid;</code></li>
+    <li><span class="tip">54. </span> Consistent spacing using CSS variables or scale (4px/8px/16px etc).</li>
+    <li><span class="tip">55. </span> Avoid scrolling horizontal unless necessary.</li>
+    <li><span class="tip">56. </span> Use <code>justify-content</code> and <code>align-items</code> in flex/grid for alignment.</li>
+    <li><span class="tip">57. </span> Show errors in forms clearly and gently.</li>
+    <li><span class="tip">58. </span> Use sticky footers: <code>position: fixed; bottom: 0; width: 100%;</code></li>
+    <li><span class="tip">59. </span> Use a loading indicator for slow content.</li>
+    <li><span class="tip">60. </span> Use <code>object-fit: cover;</code> on image containers to crop to area.</li>
+    <li><span class="tip">61. </span> Use playful microcopy for empty states (e.g., "Nothing to see yet!").</li>
+    <li><span class="tip">62. </span> Give feedback on button clicks (disabled, spinner, or color change).</li>
+    <li><span class="tip">63. </span> Use localStorage for simple dark/light mode switchers.</li>
+    <li><span class="tip">64. </span> Put important info “above the fold” (visible on page load).</li>
+    <li><span class="tip">65. </span> Use <code>aria-label</code> for icons/buttons for accessibility.</li>
+    <li><span class="tip">66. </span> Use “card” layouts (<code>box-shadow</code>, <code>border-radius</code>, <code>padding</code>) for grouped info.</li>
+    <li><span class="tip">67. </span> Use placeholder skeletons for loading state.</li>
+    <li><span class="tip">68. </span> Use CSS clamp and min/max for responsive fonts.</li>
+    <li><span class="tip">69. </span> Use <code>a[target="_blank"]</code> for external links.</li>
+    <li><span class="tip">70. </span> Use CSS filters for image effects (<code>filter: grayscale(60%);</code>)</li>
+    <li><span class="tip">71. </span> Animate transitions for modals and pop-ups.</li>
+    <li><span class="tip">72. </span> Make tables mobile-friendly (scroll, stack rows).</li>
+    <li><span class="tip">73. </span> Use <code>&lt;details&gt;&lt;summary&gt;</code> for expandable FAQs/sections.</li>
+    <li><span class="tip">74. </span> Highlight active nav with color, underline, or bold.</li>
+    <li><span class="tip">75. </span> Use badges (small colored circles) for notifications.</li>
+    <li><span class="tip">76. </span> Use tooltips for extra info (<code>title</code> attribute or CSS tooltip).</li>
+    <li><span class="tip">77. </span> Use <code>overflow: hidden;</code> for clean container boundaries.</li>
+    <li><span class="tip">78. </span> Use <code>flex-wrap</code> for multi-row flex layouts.</li>
+    <li><span class="tip">79. </span> Always have a clear call-to-action (CTA) button.</li>
+    <li><span class="tip">80. </span> Optimize images (compress for faster load).</li>
+    <li><span class="tip">81. </span> Use a consistent icon set/style across site.</li>
+    <li><span class="tip">82. </span> Use modal dialogs for focused actions.</li>
+    <li><span class="tip">83. </span> Use alert banners for urgent messages.</li>
+    <li><span class="tip">84. </span> Use accent color for highlights and actions.</li>
+    <li><span class="tip">85. </span> Use subtle backgrounds (<code>#fafaff</code>, gradients, noise).</li>
+    <li><span class="tip">86. </span> Use the simplest selector possible in CSS.</li>
+    <li><span class="tip">87. </span> Make copy concise; use bullet points for clarity.</li>
+    <li><span class="tip">88. </span> Include a “Back to Top” button on long pages.</li>
+    <li><span class="tip">89. </span> Use <code>display: none;</code> for hiding elements instead of removing from DOM if toggling.</li>
+    <li><span class="tip">90. </span> Use accessibility testing tools (WAVE, Lighthouse).</li>
+    <li><span class="tip">91. </span> Use CSS resets (like normalize.css) for consistency across browsers.</li>
+    <li><span class="tip">92. </span> Use color overlays on images for better text contrast: <code>background: rgba(0,0,0,0.3);</code></li>
+    <li><span class="tip">93. </span> Use <code>z-index</code> carefully for layering elements.</li>
+    <li><span class="tip">94. </span> Use feedback sounds (subtle) for actions (optional).</li>
+    <li><span class="tip">95. </span> Minify CSS/JS for performance when publishing.</li>
+    <li><span class="tip">96. </span> Use code comments for maintainability.</li>
+    <li><span class="tip">97. </span> Use <code>white-space: nowrap;</code> for texts you don’t want wrapped.</li>
+    <li><span class="tip">98. </span> Spell-check text before publishing!</li>
+    <li><span class="tip">99. </span> Keep all interactive elements large enough for easy touch.</li>
+    <li><span class="tip">100. </span> <span class="highlight">Keep learning, be creative, experiment and have fun!</span></li>
+  </ul>
+  <p style="text-align:center; margin-top:30px;">Happy Designing! 💫</p>
+</div>
+</body>
+</html>
